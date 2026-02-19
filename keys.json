@@ -1,0 +1,14 @@
+[
+  {
+    "key": "GUARD-XXXX-XXXX-0001",
+    "type": "VIP",
+    "expires": "2026-12-31",
+    "remaining": "Unlimited"
+  },
+  {
+    "key": "GUARD-XXXX-XXXX-0002",
+    "type": "Basic",
+    "expires": "2026-06-30",
+    "remaining": "30 days"
+  }
+]
