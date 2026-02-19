@@ -1,14 +1,8 @@
 [
   {
-    "key": "GUARD-XXXX-XXXX-0001",
+    "key": "HHH",
     "type": "VIP",
-    "expires": "2026-12-31",
+    "expires": "2026-12-31 23:59:59",
     "remaining": "Unlimited"
-  },
-  {
-    "key": "GUARD-XXXX-XXXX-0002",
-    "type": "Basic",
-    "expires": "2026-06-30",
-    "remaining": "30 days"
   }
 ]
